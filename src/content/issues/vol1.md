@@ -9,6 +9,10 @@ sample_pages:
   - image: /assets/uploads/vol2web02.png
   - image: /assets/uploads/vol2web03.png
   - image: /assets/uploads/vol2web04.png
+  - image: /assets/uploads/img9209.jpeg
+  - image: /assets/uploads/img9213.jpeg
+  - image: /assets/uploads/img9214.jpeg
+  - image: /assets/uploads/img9215.jpeg
 buy_link: 'https://fbfkomaokuri.base.shop/items/117374232'
 description: |-
   アニメ業界とフェミニズム　vol.1  
@@ -29,38 +33,39 @@ description_en: |-
   Includes a bookmark made from the same paper as the cover.
 
   The text uses recycled paper containing over 70% recycled pulp.
-
+publish_date: '2025-09-06T00:00:00.000Z'
+page_content_en: |-
   Manga
 
   • Stop-motion Introduction Manga
 
-  Epoko Iha (Artwork)
+  Epoko Iha (Sakuga)
 
   • Moyamoya
 
-  Aoshaku (Artwork)
+  Aoshaku (Sakuga)
 
   Essay
 
   • "Teasing" of Feminism and its Social Impact
 
-  Mochi (Artwork)
+  Mochi (Sakuga)
 
   Essay
 
   • To You Who Are Alone in the Anime Industry
 
-  Eccomi (Artwork)
+  Eccomi (Sakuga)
 
   • Encouragement
 
-  Asahi (Artwork)
+  Asahi (Sakuga)
 
   Dialogue
 
   • Poverty Among Animators and the Sex Industry
 
-  Asahi (Artwork), Fuku (Direction)
+  Asahi (Sakuga), Fuku (Direction)
 ---
 # 特集
 
