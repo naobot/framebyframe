@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: アニメ業界とフェミニズム Vol.2
 description: 連なる、つながる、つづいていく
 cover: /assets/uploads/イラスト7.png
