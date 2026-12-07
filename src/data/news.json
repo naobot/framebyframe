@@ -1,54 +1,78 @@
 {
   "items": [
     {
-      "title": "Vol.3 発売予定",
+      "title": "Vol.3 海外ルーツのアニメ業界人",
       "year": "2027",
       "month": "03",
-      "date_note": "2027年春頃",
-      "description": "Vol.3の制作を進めています。\n詳細が決まり次第、こちらとSNSでお知らせします。",
-      "link": "/issues"
+      "date_note": "2027年3月14日",
+      "description": "コマ送りvol.3 海外ルーツのアニメ業界人\n2027年3月14日　COMITIA159にて発売予定",
+      "link": "https://x.com/fbf_komaokuri",
+      "date_note_en": "March 14, 2027",
+      "day": "14",
+      "description_en": "Frame-by-frame animation vol.3: Anime industry professionals with overseas roots\nScheduled for release on March 14, 2027 at COMITIA 159",
+      "title_en": "Vol.3 Anime Industry Professionals with Overseas Roots"
     },
     {
       "year": "2026",
       "month": "04",
       "title": "Vol.2の情報を公開しました",
-      "day": "19"
+      "day": "19",
+      "date_note_en": "/issue",
+      "title_en": "Information for Vol. 2 has been released."
     },
     {
       "title": "オンラインストアを公開しました",
       "month": "09",
       "day": "09",
-      "year": "2025"
+      "year": "2025",
+      "link": "https://fbfkomaokuri.base.shop/",
+      "title_en": "We have launched our online store."
     },
     {
       "title": "Vol.1の情報を公開しました",
       "year": "2025",
       "month": "08",
-      "day": "28"
+      "day": "28",
+      "link": "/issue",
+      "title_en": "Information for Vol. 1 has been released."
     },
     {
       "title": "各種SNSアカウントを開設しました",
       "year": "2025",
       "month": "05",
-      "day": "18"
+      "day": "18",
+      "title_en": "We have opened various social media accounts."
     },
     {
       "title": "HPを公開しました",
       "year": "2025",
       "month": "05",
-      "day": "18"
+      "day": "18",
+      "title_en": "We have launched our website."
     },
     {
-      "title": "vol.4発売予定",
+      "title": "vol.4 アニメ業界とLGBTQ+",
       "year": "2027",
       "month": "12",
-      "date_note": "2027年秋〜冬頃"
+      "date_note": "2027年秋頃",
+      "title_en": "Vol. 4 The Anime Industry and LGBTQ+",
+      "date_note_en": "Autumn 2027"
     },
     {
-      "title": "vol.5発売予定",
+      "title": "vol.5 男性アニメ業界人の視点から",
       "year": "2028",
       "month": "4",
-      "date_note": "2028年春頃"
+      "date_note": "2028年春頃",
+      "title_en": "From the perspective of a male anime industry professional",
+      "date_note_en": "Spring 2028"
+    },
+    {
+      "title": "HPを移転しました。",
+      "year": "2026",
+      "month": "12",
+      "day": "10",
+      "description": "新しいURLはhttps://www.frame-by-frame.net/です。\nよろしくお願いします。",
+      "title_en": "We have moved our website."
     }
   ]
 }
