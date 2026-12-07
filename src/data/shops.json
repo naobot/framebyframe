@@ -1,28 +1,68 @@
 {
   "title": "取扱店",
   "subtitle": "Shop List",
-  "intro": "コマ送りをお取り扱いいただいている書店・ショップの一覧です。\n\n在庫状況は各店舗にお問い合わせください。",
+  "intro": "コマ送りをお取り扱いいただいている書店・ショップの一覧です。\n\n在庫状況は各店舗にお問い合わせください。\n\n[**『コマ送り』お取り扱い希望の書店様はこちらからお申し込みください**](https://forms.gle/4LQJzu1dYhegcExr6)",
   "title_en": "Shop List",
   "subtitle_en": "Where to find us",
   "intro_en": "Shops and bookstores currently stocking Frame by Frame.\n\nPlease contact each shop directly to check availability.",
   "shops": [
     {
-      "name": "Sample Bookstore",
-      "region": "Tokyo",
-      "address": "1-2-3 Somewhere, Shibuya-ku, Tokyo",
-      "website": "https://example.com"
-    },
-    {
-      "name": "Sample Shop",
-      "region": "Tokyo",
+      "name": "小さな書店『裂け目』",
+      "region": "宮城県仙台市",
       "address": "",
-      "website": ""
+      "website": "http://sakeme.shop/"
     },
     {
-      "name": "Sample Gallery",
-      "region": "Montréal",
-      "address": "123 Rue Example, Montréal, QC",
-      "website": "https://example.com"
+      "name": "本と喫茶サッフォー",
+      "region": "茨城県・つくば市",
+      "address": "",
+      "website": "https://bookcafe-sappho.com/"
+    },
+    {
+      "name": "本屋B&B",
+      "region": "東京都・下北沢",
+      "address": "",
+      "website": "https://bookandbeer.com/"
+    },
+    {
+      "name": "よりまし堂",
+      "region": "東京都・日野市",
+      "website": "https://yorimashido.stores.jp/"
+    },
+    {
+      "name": "マルジナリア書店",
+      "region": "東京都・府中市",
+      "website": "https://yorunoyohaku.com/"
+    },
+    {
+      "name": "コ本や",
+      "region": "東京都・新宿区",
+      "website": "https://honkbooks.com/"
+    },
+    {
+      "name": "百年",
+      "region": "東京都・吉祥寺",
+      "website": "http://www.100hyakunen.com/"
+    },
+    {
+      "name": "道草書店",
+      "region": "神奈川県・真鶴町",
+      "website": "https://change-to-the-border.jimdosite.com/"
+    },
+    {
+      "name": " 南十字",
+      "region": "神奈川・小田原",
+      "website": "https://minamijujibooks.com/"
+    },
+    {
+      "name": "NEVER STOP THINKING",
+      "region": "京都府・右京区",
+      "website": "https://nsthinking.official.ec/"
+    },
+    {
+      "name": " 本屋メガホン",
+      "region": "京都府・中京区",
+      "website": "https://booksmegafon.stores.jp/"
     }
   ]
 }
