@@ -6,12 +6,16 @@ cover: /assets/uploads/イラスト7.png
 photos:
   - image: /assets/uploads/イラスト3.png
   - image: /assets/uploads/イラスト4.png
+  - image: /assets/uploads/IMG_3249.JPG
 sample_pages:
   - image: /assets/uploads/vol2_コミック_001.png
   - image: /assets/uploads/vol2_コミック_2.png
   - image: /assets/uploads/vol2_コミック_3.png
   - image: /assets/uploads/vol2_コミック_4.png
   - image: /assets/uploads/vol2_コミック_5.png
+  - image: /assets/uploads/.jpg
+  - image: /assets/uploads/イラスト10 (1).png
+  - image: /assets/uploads/イラスト10.png
 buy_link: 'https://fbfkomaokuri.base.shop/items/143642417'
 description_en: 'Connecting, Linking, and Continuing'
 page_content_en: >-
@@ -67,7 +71,7 @@ page_content_en: >-
 
   ・Everyone's Action Tips
 title_en: The Anime Industry and Feminism Vol. 2
-publish_date: 2026/05/04
+publish_date: '2026-05-04T00:00:00.000Z'
 ---
 B6/本文164P/￥1500
 
