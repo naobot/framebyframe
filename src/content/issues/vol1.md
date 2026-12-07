@@ -14,22 +14,10 @@ sample_pages:
   - image: /assets/uploads/img9214.jpeg
   - image: /assets/uploads/img9215.jpeg
 buy_link: 'https://fbfkomaokuri.base.shop/items/117374232'
-description: |-
-  アニメ業界とフェミニズムvol.1
-
-  誰も置いていかない物語を目指して
-description_en: |-
-  The Anime Industry and Feminism Vol. 1
-
-  No One Left Behind the storty.
+description: 誰も置いていかない物語を目指して
+description_en: No One Left Behind the storty.
 publish_date: '2025-09-06T00:00:00.000Z'
 page_content_en: >-
-  The Anime Industry and Feminism Vol. 1
-
-
-  No One Left Behind the storty.
-
-
   B6 size / 78 pages / ¥1500
 
 
