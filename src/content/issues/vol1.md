@@ -15,26 +15,25 @@ sample_pages:
   - image: /assets/uploads/img9215.jpeg
 buy_link: 'https://fbfkomaokuri.base.shop/items/117374232'
 description: |-
-  アニメ業界とフェミニズム　vol.1  
-  誰も置いていかない物語を目指して
+  アニメ業界とフェミニズムvol.1
 
-    
-  B6/本文78P/￥1500  
-    
-  表紙と同じ紙を使用したしおり付き。  
-  本文には、古紙パルプを70％以上配合した再生紙を使用しています。
+  誰も置いていかない物語を目指して
 description_en: |-
   The Anime Industry and Feminism Vol. 1
 
-  Aiming for a Story That Leaves No One Behind
+  No One Left Behind the storty.
+publish_date: '2025-09-06T00:00:00.000Z'
+page_content_en: |-
+  The Anime Industry and Feminism Vol. 1
+
+  No One Left Behind the storty.
 
   B6 size / 78 pages / ¥1500
 
   Includes a bookmark made from the same paper as the cover.
 
   The text uses recycled paper containing over 70% recycled pulp.
-publish_date: '2025-09-06T00:00:00.000Z'
-page_content_en: |-
+
   Manga
 
   • Stop-motion Introduction Manga
@@ -67,6 +66,15 @@ page_content_en: |-
 
   Asahi (Sakuga), Fuku (Direction)
 ---
+アニメ業界とフェミニズムvol.1
+
+誰も置いていかない物語を目指して
+
+B6/本文78P/￥1500
+
+表紙と同じ紙を使用したしおり付き。  
+本文には、古紙パルプを70％以上配合した再生紙を使用しています。
+
 # 特集
 
 ## まんが
