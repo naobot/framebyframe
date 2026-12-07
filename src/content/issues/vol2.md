@@ -6,7 +6,6 @@ cover: /assets/uploads/イラスト7.png
 photos:
   - image: /assets/uploads/イラスト3.png
   - image: /assets/uploads/イラスト4.png
-  - image: /assets/uploads/IMG_3249.JPG
 sample_pages:
   - image: /assets/uploads/vol2_コミック_001.png
   - image: /assets/uploads/vol2_コミック_2.png
