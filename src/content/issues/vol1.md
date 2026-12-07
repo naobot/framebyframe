@@ -98,6 +98,7 @@ page_content_en: >-
 
 
   Asahi (Sakuga), Fuku (Direction)
+title_en: The Anime Industry and Feminism Vol. 1
 ---
 アニメ業界とフェミニズムvol.1
 
