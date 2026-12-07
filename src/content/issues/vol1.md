@@ -39,6 +39,9 @@ page_content_en: >-
   The text uses recycled paper containing over 70% recycled pulp.
 
 
+  * * *
+
+
   Animation is a major industry in Japan.
 
 
@@ -56,6 +59,9 @@ page_content_en: >-
 
   We've gathered these as they are, including emotional fluctuations and
   heartfelt experiences, as the reality of the present moment.
+
+
+  * * *
 
 
   Manga
@@ -122,6 +128,8 @@ B6/本文78P/￥1500
 
 第1号目となる本号では、「アニメ」と「フェミニズム」について、自分の言葉で語ることがテーマです。  
 感情の揺らぎや切実な体験も含めて、今ここにある現実としてありのままに集めました。
+
+* * *
 
 ## まんが
 
