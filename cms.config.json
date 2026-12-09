@@ -119,20 +119,20 @@
       "fields": [
         {
           "name": "items",
-          "label": "News Items",
+          "label": "お知らせ一覧",
           "type": "list-of-objects",
           "fields": [
-            { "name": "title", "label": "Heading", "type": "text", "required": true },
-            { "name": "title_en", "label": "Heading (EN)", "type": "text", "required": false },
-            { "name": "year", "label": "Year", "type": "text", "required": true },
-            { "name": "month", "label": "Month", "type": "text", "required": false },
-            { "name": "day", "label": "Day", "type": "text", "required": false },
-            { "name": "date_note", "label": "Date Note (shown instead of the date)", "type": "text", "required": false },
-            { "name": "date_note_en", "label": "Date Note (EN)", "type": "text", "required": false },
-            { "name": "photos", "label": "Photos", "type": "image-list", "required": false },
-            { "name": "link", "label": "Link", "type": "text", "required": false },
-            { "name": "description", "label": "Description", "type": "textarea", "required": false },
-            { "name": "description_en", "label": "Description (EN)", "type": "textarea", "required": false }
+            { "name": "title", "label": "見出し", "type": "text", "required": true },
+            { "name": "title_en", "label": "見出し（英語）", "type": "text", "required": false },
+            { "name": "year", "label": "年（例：2026）。今日より後の日付は「Upcoming」に表示され、その日になると「News」に移ります", "type": "text", "required": true },
+            { "name": "month", "label": "月（空欄の場合は年末として扱われます）", "type": "text", "required": false },
+            { "name": "day", "label": "日（空欄の場合は月末として扱われます）", "type": "text", "required": false },
+            { "name": "date_note", "label": "日付メモ：日付の代わりに表示する文言（表示のみ。News／Upcomingの振り分けには影響しません）", "type": "text", "required": false },
+            { "name": "date_note_en", "label": "日付メモ（英語）", "type": "text", "required": false },
+            { "name": "photos", "label": "写真", "type": "image-list", "required": false },
+            { "name": "link", "label": "リンク：サイト内ページ（例：/issues、/shops）または https:// から始まるURL", "type": "text", "required": false },
+            { "name": "description", "label": "説明", "type": "textarea", "required": false },
+            { "name": "description_en", "label": "説明（英語）", "type": "textarea", "required": false }
           ]
         }
       ]

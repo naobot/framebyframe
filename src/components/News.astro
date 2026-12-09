@@ -35,7 +35,8 @@ function formatDate(item: NewsItem) {
 }
 
 // Comparable YYYYMMDD key. A missing month means end of year and a missing day
-// means end of month, so "2026.04" stays upcoming until April is over.
+// means end of month, so "2026.04" stays upcoming until April 30.
+// An item moves from Upcoming to News on its own date.
 function sortKey(item: NewsItem) {
   const year = Number(item.year);
   if (!year) return 0;
@@ -53,12 +54,12 @@ const todayKey =
 const keyed = items.map((item) => ({ item, key: sortKey(item) }));
 
 const upcoming = keyed
-  .filter(({ key }) => key >= todayKey)
+  .filter(({ key }) => key > todayKey)
   .sort((a, b) => a.key - b.key);
 
 // Undated items (key 0) land here too, at the bottom.
 const past = keyed
-  .filter(({ key }) => key < todayKey)
+  .filter(({ key }) => key <= todayKey)
   .sort((a, b) => b.key - a.key);
 ---
 
@@ -113,7 +114,7 @@ const past = keyed
     const keyOf = (el: Element) => Number(el.getAttribute('data-sort-key')) || 0;
 
     const stale = [...upcomingGroup.querySelectorAll('.news-row')].filter(
-      (row) => keyOf(row) < todayKey
+      (row) => keyOf(row) <= todayKey
     );
 
     for (const row of stale) {
